@@ -2,9 +2,9 @@
 
 Zero-dependency Node.js CLI, open JSON pricing dataset (`pricing-2027.json`), and developer reference for estimating real monthly residential proxy bills (including anti-bot retry overhead) across **Bright Data, Oxylabs, Decodo (Smartproxy), IPRoyal, and Webshare**.
 
-- **Interactive Web Calculator (No Signup)**: [itzkashan.dev/tools/residential-proxy-cost-calculator](https://itzkashan.dev/tools/residential-proxy-cost-calculator)
-- **Full 2027 Bright Data Alternatives Guide**: [itzkashan.dev/blog/best-bright-data-alternatives](https://itzkashan.dev/blog/best-bright-data-alternatives)
-- **Head-to-Head Proxy Review (Oxylabs vs Decodo vs IPRoyal)**: [itzkashan.dev/blog/oxylabs-vs-iproyal-vs-smartproxy-web-scraping-ai-agents](https://itzkashan.dev/blog/oxylabs-vs-iproyal-vs-smartproxy-web-scraping-ai-agents)
+- Try the interactive [2027 Residential Proxy Cost Calculator](https://itzkashan.dev/tools/residential-proxy-cost-calculator) online (free, no signup)
+- Read the full [Best Bright Data Alternatives (2027) Guide](https://itzkashan.dev/blog/best-bright-data-alternatives) covering 8 providers, Web Unlocker replacements, and self-hosted stacks
+- Compare the top three proxy networks in our [Oxylabs vs Decodo vs IPRoyal 2027 Review](https://itzkashan.dev/blog/oxylabs-vs-iproyal-vs-smartproxy-web-scraping-ai-agents)
 
 ---
 
