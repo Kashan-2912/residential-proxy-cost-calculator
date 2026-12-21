@@ -1,0 +1,94 @@
+{
+  "updatedAt": "2026-12-21",
+  "year": 2027,
+  "currency": "USD",
+  "source": "https://itzkashan.dev/blog/best-bright-data-alternatives",
+  "payloadPresetsKb": {
+    "json": 150,
+    "html": 500,
+    "js": 2200
+  },
+  "providers": {
+    "webshare": {
+      "name": "Webshare",
+      "poolSize": "80M+ IPs",
+      "kyc": "None",
+      "rollover": "Monthly reset",
+      "paygRate": 3.5,
+      "monthlyTiers": [
+        { "gb": 1, "price": 3.5, "label": "1 GB Starter ($3.50/GB)" },
+        { "gb": 10, "price": 28, "label": "10 GB plan ($2.80/GB)" },
+        { "gb": 50, "price": 120, "label": "50 GB plan ($2.40/GB)" },
+        { "gb": 100, "price": 225, "label": "100 GB plan ($2.25/GB)" },
+        { "gb": 250, "price": 500, "label": "250 GB plan ($2.00/GB)" },
+        { "gb": 500, "price": 900, "label": "500 GB plan ($1.80/GB)" },
+        { "gb": 1000, "price": 1500, "label": "1 TB plan ($1.50/GB)" }
+      ]
+    },
+    "decodo": {
+      "name": "Decodo (Smartproxy)",
+      "poolSize": "115M+ IPs",
+      "kyc": "Instant self-serve",
+      "rollover": "Monthly reset (12-mo PAYG)",
+      "paygRate": 4.0,
+      "monthlyTiers": [
+        { "gb": 10, "price": 35, "label": "10 GB plan ($3.50/GB)" },
+        { "gb": 25, "price": 80, "label": "25 GB plan ($3.20/GB)" },
+        { "gb": 50, "price": 150, "label": "50 GB plan ($3.00/GB)" },
+        { "gb": 100, "price": 275, "label": "100 GB plan ($2.75/GB)" },
+        { "gb": 250, "price": 650, "label": "250 GB plan ($2.60/GB)" },
+        { "gb": 500, "price": 1250, "label": "500 GB plan ($2.50/GB)" },
+        { "gb": 1000, "price": 2000, "label": "1 TB plan ($2.00/GB)" }
+      ]
+    },
+    "iproyal": {
+      "name": "IPRoyal",
+      "poolSize": "64M+ IPs",
+      "kyc": "Instant self-serve",
+      "rollover": "Never expires",
+      "paygOnly": true,
+      "paygBrackets": [
+        { "minGb": 5000, "rate": 1.75, "label": "Bulk 5 TB+ PAYG ($1.75/GB)" },
+        { "minGb": 1000, "rate": 2.2, "label": "Bulk 1 TB PAYG ($2.20/GB)" },
+        { "minGb": 500, "rate": 2.75, "label": "500 GB PAYG ($2.75/GB)" },
+        { "minGb": 250, "rate": 3.3, "label": "250 GB PAYG ($3.30/GB)" },
+        { "minGb": 100, "rate": 3.85, "label": "100 GB PAYG ($3.85/GB)" },
+        { "minGb": 50, "rate": 4.41, "label": "50 GB PAYG ($4.41/GB)" },
+        { "minGb": 10, "rate": 5.51, "label": "10 GB PAYG ($5.51/GB)" },
+        { "minGb": 2, "rate": 6.45, "label": "Small PAYG ($6.45/GB)" },
+        { "minGb": 1, "rate": 7.35, "label": "1 GB PAYG ($7.35/GB)" }
+      ]
+    },
+    "oxylabs": {
+      "name": "Oxylabs",
+      "poolSize": "175M+ IPs",
+      "kyc": "Low (self-serve)",
+      "rollover": "Monthly reset",
+      "paygRate": 8.0,
+      "monthlyTiers": [
+        { "gb": 5, "price": 30, "label": "5 GB Micro ($6.00/GB)" },
+        { "gb": 15, "price": 80, "label": "15 GB Starter ($5.33/GB)" },
+        { "gb": 50, "price": 225, "label": "50 GB Regular ($4.50/GB)" },
+        { "gb": 100, "price": 400, "label": "100 GB Scale ($4.00/GB)" },
+        { "gb": 250, "price": 875, "label": "250 GB Business ($3.50/GB)" },
+        { "gb": 500, "price": 1500, "label": "500 GB Enterprise ($3.00/GB)" },
+        { "gb": 1000, "price": 2500, "label": "1 TB Enterprise ($2.50/GB)" }
+      ]
+    },
+    "brightdata": {
+      "name": "Bright Data",
+      "poolSize": "400M+ claimed",
+      "kyc": "Strict KYC review",
+      "rollover": "Monthly reset",
+      "paygRate": 8.0,
+      "monthlyTiers": [
+        { "gb": 10, "price": 58, "label": "10 GB tier ($5.80/GB)" },
+        { "gb": 50, "price": 250, "label": "50 GB tier ($5.00/GB)" },
+        { "gb": 100, "price": 430, "label": "100 GB tier ($4.30/GB)" },
+        { "gb": 250, "price": 950, "label": "250 GB tier ($3.80/GB)" },
+        { "gb": 500, "price": 1750, "label": "500 GB tier ($3.50/GB)" },
+        { "gb": 1000, "price": 2500, "label": "1 TB Enterprise ($2.50/GB)" }
+      ]
+    }
+  }
+}

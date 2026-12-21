@@ -1,0 +1,34 @@
+{
+  "name": "residential-proxy-cost-calculator",
+  "version": "1.0.0",
+  "description": "Open-source 2027 CLI and pricing dataset for estimating residential proxy bandwidth (with retry overhead) and comparing Bright Data, Oxylabs, Decodo (Smartproxy), IPRoyal, and Webshare.",
+  "type": "module",
+  "main": "./calculator.mjs",
+  "bin": {
+    "proxy-cost": "./cli.mjs"
+  },
+  "scripts": {
+    "start": "node cli.mjs",
+    "example:monthly": "node cli.mjs --gb 100 --retry 15 --mode monthly",
+    "example:pages": "node cli.mjs --pages 100000 --payload js --retry 30 --mode payg"
+  },
+  "keywords": [
+    "residential-proxy",
+    "proxy-calculator",
+    "web-scraping",
+    "bright-data-alternatives",
+    "oxylabs",
+    "decodo",
+    "smartproxy",
+    "iproyal",
+    "webshare",
+    "crawlee",
+    "ai-agents"
+  ],
+  "author": "Muhammad Kashan Ashraf <https://itzkashan.dev>",
+  "homepage": "https://itzkashan.dev/tools/residential-proxy-cost-calculator",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
